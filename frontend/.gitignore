@@ -1,0 +1,12 @@
+# Python / Backend
+backend/__pycache__/
+backend/.env
+*.pyc
+*.pyo
+
+# Flutter / Frontend (zaten kendi içinde var ama ana dizine de koymak garanti olur)
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/.idea/
+frontend/*.iml
