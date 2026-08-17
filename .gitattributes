@@ -1,0 +1,6 @@
+frontend/ios/** linguist-generated=true
+frontend/android/** linguist-generated=true
+frontend/windows/** linguist-generated=true
+frontend/linux/** linguist-generated=true
+frontend/macos/** linguist-generated=true
+frontend/web/** linguist-generated=true
